@@ -1,4 +1,4 @@
-Function names should use underscores between the name. Variables should use camel case. Spaces should exist between function call parameters. See the example below. Tabs should be used.
+Function names should use underscores between the name. Variables should use camel case. Spaces should exist between function call parameters. See the example below. 4 spaces should be used.
 
 ```C
 void my_function(int myVar1, int myVar2) {
