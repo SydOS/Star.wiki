@@ -6,6 +6,12 @@
 - Spaces should exist between function call parameters. 
 - 4 spaces should be used.
 - Function opening braces are on the same line as the definition.
+- A single blank line should separate blocks of code based on what they do.
+### Commenting
+- You should comment each block with what it does.
+- `if` and `for` statements should be commented at the beginning to explain what the conditions are.
+- Generally there should be a comment around every 3 lines-ish to keep the reader informed.
+- Keep comments updated.
 
 ### Example
 ```C
