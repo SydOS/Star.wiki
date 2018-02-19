@@ -2,12 +2,11 @@ SydOS requires an i686-elf toolchain to get started. You can see if your package
 
 Make sure to add `$HOME/tools` to your PATH environment variable.
 
-**In addition to the custom toolchain you will need NASM. The one that comes with Xcode WILL NOT WORK.**
+**In addition to the custom toolchain you will need NASM and the build essentials for your distro. The copy of NASM that comes with Xcode WILL NOT WORK.**
 
 To build just the i686-elf toolchain:
 ```
 cd scripts && ./toolchain-i686.sh
-[package_manager_of_choice] install nasm
 ```
 
 To build just the all toolchains:
