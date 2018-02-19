@@ -16,7 +16,13 @@
 
 ### Example
 ```C
-void my_function(int myVar1, int myVar2) {
+/**
+ * Runs a preset math operation on two integer inputs.
+ * @param  myVar1 Base integer
+ * @param  myVar2 Data integer
+ * @return        The resulting integer after our operations
+ */
+int my_function(int myVar1, int myVar2) {
     // Run some math operations on our input variables
     return some_math_function(myVar1 + myVar2);
 }
