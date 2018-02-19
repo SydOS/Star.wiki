@@ -12,6 +12,7 @@
 - `if` and `for` statements should be commented at the beginning to explain what the conditions are.
 - Generally there should be a comment around every 3 lines-ish to keep the reader informed.
 - Keep comments updated.
+- Comment all functions, including what each argument does. Check and see if `DocBlockr` is supported on your text editor, it helps a lot.
 
 ### Example
 ```C
