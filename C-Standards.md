@@ -16,6 +16,7 @@
 ### Example
 ```C
 void my_function(int myVar1, int myVar2) {
+    // Run some math operations on our input variables
     return some_math_function(myVar1 + myVar2);
 }
 ```
