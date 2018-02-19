@@ -7,9 +7,11 @@ Make sure to add `$HOME/tools` to your PATH environment variable.
 To build just the i686-elf toolchain:
 ```
 cd scripts && ./toolchain-i686.sh
+[package_manager_of_choice] install nasm
 ```
 
 To build just the all toolchains:
 ```
 cd scripts && ./all.sh
+[package_manager_of_choice] install nasm
 ```
